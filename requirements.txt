@@ -1,0 +1,23 @@
+# LiveKit Voice Interruption Handler - Dependencies
+
+# Core LiveKit dependencies
+livekit-agents>=0.8.0
+livekit>=0.11.0
+
+# LiveKit plugins for STT, LLM, TTS, and VAD
+livekit-plugins-openai>=0.6.0
+livekit-plugins-deepgram>=0.6.0
+livekit-plugins-silero>=0.6.0
+
+# Environment variable management
+python-dotenv>=1.0.0
+
+# Testing dependencies
+pytest>=7.0.0
+pytest-asyncio>=0.21.0
+
+# Development dependencies (optional)
+black>=23.0.0
+mypy>=1.0.0
+ruff>=0.1.0
+
